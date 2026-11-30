@@ -2,144 +2,144 @@ services:
   clouddriver-armory:
     baseService: clouddriver
     image:
-      imageId: sha256:1571540c94e3496537e3fd0ab8cfc141700160b725704ab75017ac032e4db2d8
+      imageId: sha256:780747b69411360b5b1ea7311635cda2f678dd2714ede4d562439bd04f456821
       repository: armory/clouddriver-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   deck-armory:
     baseService: deck
     image:
-      imageId: sha256:f517c1d767945e6744f14b61af48fe4644a0cccb0fda44655c901c2dd163e1b6
+      imageId: sha256:422162e3c4a95e65a9ae056d04e5385c40c8411331192707b374dcb7bbbd6de1
       repository: armory/deck-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   dinghy:
     baseService: dinghy
     image:
-      imageId: sha256:f364a04eeb92223814f45eaa2edc00a8f69ef16e95bd81615825dd70f8d6ce79
+      imageId: sha256:e18838c56957c03c7b4fc89818824b7506f628cfe260381630c12416ef27282c
       repository: armory/dinghy
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   echo-armory:
     baseService: echo
     image:
-      imageId: sha256:59283f2332a30020a35f1278ac0eb7293aa033df75289e00b9d08de3e6b39aea
+      imageId: sha256:9d97aa7e2b9934443395353f883b0ef6dcd45955a5939e97b11722566952010f
       repository: armory/echo-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   fiat-armory:
     baseService: fiat
     image:
-      imageId: sha256:b8df1c57ff395e532dc334fd8d3e6b1bdd6ee1ef14d4bfdfa0388019bae93592
+      imageId: sha256:7ab0a11f88c02c7d5a6e59693b548978725914bc2c85a8c0f205feb5d220fb38
       repository: armory/fiat-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   front50-armory:
     baseService: front50
     image:
-      imageId: sha256:c599e603e2119ddee39793fc26bd72c4ac23727483a84dad9ad8cfc4bd44b833
+      imageId: sha256:f2d157d1bc0ee42bfae029e7291611d1614ab1718d2db48269c1d4e1802548fe
       repository: armory/front50-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   gate-armory:
     baseService: gate
     image:
-      imageId: sha256:7ecf4d6495198558ef961bbb44bd9eb3668b719785dde21dcc91572911f8239d
+      imageId: sha256:40674c9426c19bb3cc44b8041e2f0a3574c0c8ae7c9f288653c7fb58aff316dd
       repository: armory/gate-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   igor-armory:
     baseService: igor
     image:
-      imageId: sha256:8177ff5527fcd1b7d00885247faa385e1c506a17be2a6f9870389f1d6ce6c98d
+      imageId: sha256:0efc305d811d8881ceb16e98cfc7bd3362f4e3f7fad0ce2e2d6c0ec58ecba950
       repository: armory/igor-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   kayenta-armory:
     baseService: kayenta
     image:
-      imageId: sha256:198a44bc19b42494ba338221b94e0ab178a1ce559a3c7517799da35f498916e3
+      imageId: sha256:7636e62b2b7b7616238f1acb6c74f8a676e97b10f659dd61fcb44afc8b9f225b
       repository: armory/kayenta-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   orca-armory:
     baseService: orca
     image:
-      imageId: sha256:fc969e9a91dd9c7677a1cdc47159c58fedf55e42c9054f368c606e472f2e0d37
+      imageId: sha256:b07ce67b64dd27ed5a1e033fc1bb7562412f1e4717130f32ba84c544a690cbe9
       repository: armory/orca-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   rosco-armory:
     baseService: rosco
     image:
-      imageId: sha256:abe2cee78d592bebca8d0899ec62198282167ffce9003de74361f515b2c3f3f0
+      imageId: sha256:abd33a1df9738bebfcae34c482ede447f597e5e8a1ced6a436a8205de7029bf4
       repository: armory/rosco-armory
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
   terraformer:
     baseService: terraformer
     image:
-      imageId: sha256:d6e8673abfa686c8fd82d7dc9171e4821ba6693c8a3557de6037087084af76c1
+      imageId: sha256:855951f65687634ae48195c22b71713451dccf7f69ad4040fb00225c2e9c494c
       repository: armory/terraformer
-      tag: 2026.11.17.11.54.00.release-2.40.x
+      tag: 2026.11.30.17.47.09.release-2.40.x
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 08c2dfae0ac29ccbe9c89cf85b1da064f8f62ca1
+      sha: 993a5ece3b233fe9410b6aa8784c9c9938481e75
