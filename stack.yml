@@ -14,15 +14,15 @@ services:
   deck-armory:
     baseService: deck
     image:
-      imageId: sha256:6ca428bc1274fa4fbba1c4f715f8a535d16626e7920dd1f532256ba204983868
+      imageId: sha256:60d3207bfa82b5f44d2a0dfb5d5a3cf954d44fe1e81587d2ba3f300fc99f2944
       repository: armory/deck-armory
-      tag: 2026.11.23.13.05.50.main
+      tag: 2026.12.08.21.33.43.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 8de50df77fe25240cbbe0cfdad4be22346cff45b
+      sha: ff490611bfcbea953fbfeaf78edb03efc1b21404
   dinghy:
     baseService: dinghy
     image:
