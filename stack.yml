@@ -134,12 +134,12 @@ services:
   terraformer:
     baseService: terraformer
     image:
-      imageId: sha256:453654d18041dfdd8cb18e798ca8e03335fa18077fefaa778daa9fd8c585459b
+      imageId: sha256:0fd32ecf80bfd7ca4a4119bb1a0e524dbe89ba69bca2db2017389ded90dc6d33
       repository: armory/terraformer
-      tag: 2026.11.17.13.23.11.main
+      tag: 2026.12.15.21.37.12.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 355befe18d42681bdbb570344dd3bce94343227c
+      sha: 15db5cf8d5d2029f32092a42001640e406a0015b
