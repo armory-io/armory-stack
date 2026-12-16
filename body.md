@@ -6,68 +6,68 @@
 
 ### clouddriver-armory
 
-- Image: `armory/clouddriver-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/clouddriver-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### deck-armory
 
-- Image: `armory/deck-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/deck-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### dinghy
 
-- Image: `armory/dinghy:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/dinghy:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### echo-armory
 
-- Image: `armory/echo-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/echo-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
+- Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
+
+### fiat-armory
+
+- Image: `armory/fiat-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### front50-armory
 
-- Image: `armory/front50-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/front50-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### gate-armory
 
-- Image: `armory/gate-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/gate-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### igor-armory
 
-- Image: `armory/igor-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/igor-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### kayenta-armory
 
-- Image: `armory/kayenta-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
-- Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
-
-### orca-armory
-
-- Image: `armory/orca-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/kayenta-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### rosco-armory
 
-- Image: `armory/rosco-armory:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/rosco-armory:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 ### terraformer
 
-- Image: `armory/terraformer:2026.12.04.20.48.53.release-2.40.x`
-- Service VCS: [81289c788efb92bad4ea0a6245a185c0031fa67d](https://github.com/armory-io/armory-extensions/commit/81289c788efb92bad4ea0a6245a185c0031fa67d)
+- Image: `armory/terraformer:2026.12.16.21.39.57.release-2.40.x`
+- Service VCS: [919b8afef69449f6e594c80d9096b036032d0f2d](https://github.com/armory-io/armory-extensions/commit/919b8afef69449f6e594c80d9096b036032d0f2d)
 - Base Service VCS: [](https://github.com/spinnaker/spinnaker/commit/)
 
 Event Payload
@@ -87,9 +87,9 @@ Event Payload
       "details": {
         "baseService": "clouddriver",
         "image": {
-          "imageId": "sha256:f8e2b82e7de428e58cc71167754f359c8eaf52dbd212a0e593c9ed5ac1170a65",
+          "imageId": "sha256:f09072307526e26e1b6d1389ea98c1dab285a4bc28ba46f07bbd795a82915f04",
           "repository": "armory/clouddriver-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -97,7 +97,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "clouddriver-armory"
@@ -114,9 +114,9 @@ Event Payload
       "details": {
         "baseService": "deck",
         "image": {
-          "imageId": "sha256:56013086cc330f91b6071c5fcca29031cdaea23ce404a7df557d2eea82d29244",
+          "imageId": "sha256:1ef759e47e343915948b74f2a2c6ff3c6aa7c50abfc46537487cd912070742f0",
           "repository": "armory/deck-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -124,7 +124,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "deck-armory"
@@ -141,9 +141,9 @@ Event Payload
       "details": {
         "baseService": "dinghy",
         "image": {
-          "imageId": "sha256:4c9e373ca3c02aca9e0f881ab0f544a10b3802501bf5f952288d651778a306af",
+          "imageId": "sha256:5419d248a05068cc485819912e5b01edf4f6d6cc2d58e9bbc3c69fec1d6229dc",
           "repository": "armory/dinghy",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -151,7 +151,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "dinghy"
@@ -168,9 +168,9 @@ Event Payload
       "details": {
         "baseService": "echo",
         "image": {
-          "imageId": "sha256:9ed2756d60ee32cc5aa0b6667f9c33703862493a07539bc37a8134982899da9d",
+          "imageId": "sha256:85700e5e9d87f23c2ba7a280e6d51c1906776b30e3daee6a5ab412d5b2a4e2e1",
           "repository": "armory/echo-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -178,7 +178,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "echo-armory"
@@ -193,11 +193,11 @@ Event Payload
         "sha": ""
       },
       "details": {
-        "baseService": "front50",
+        "baseService": "fiat",
         "image": {
-          "imageId": "sha256:aaa5423032ec5c6c53a08084d58a34408df3e3495f15772ab965ace78a033769",
-          "repository": "armory/front50-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "imageId": "sha256:6e177ff4c3fc2dc10ae6151655d3069b99db8761b96e58b61c8e957f34a77995",
+          "repository": "armory/fiat-armory",
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -205,7 +205,34 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
+        }
+      },
+      "name": "fiat-armory"
+    },
+    {
+      "baseVcs": {
+        "repo": {
+          "orgName": "spinnaker",
+          "repoName": "spinnaker",
+          "type": "github"
+        },
+        "sha": ""
+      },
+      "details": {
+        "baseService": "front50",
+        "image": {
+          "imageId": "sha256:895eaa6f250167db6c156509fdecacc8d1508a41a19c823afaf23649bf9d0f06",
+          "repository": "armory/front50-armory",
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
+        },
+        "vcs": {
+          "repo": {
+            "orgName": "armory-io",
+            "repoName": "armory-extensions",
+            "type": "github"
+          },
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "front50-armory"
@@ -222,9 +249,9 @@ Event Payload
       "details": {
         "baseService": "gate",
         "image": {
-          "imageId": "sha256:679a18372a1225a77d8329e4c9f610f65f8a8c1c6ac0281d255cdc49f7b430fe",
+          "imageId": "sha256:d4d54e690616801d2bdab9a0d77843a1d46cc3ccfe7f17070a3d3f55588e41c5",
           "repository": "armory/gate-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -232,7 +259,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "gate-armory"
@@ -249,9 +276,9 @@ Event Payload
       "details": {
         "baseService": "igor",
         "image": {
-          "imageId": "sha256:677697902324b8f47b5256a9b7b079a4f99078bf6b2bb939acec8a88949cf351",
+          "imageId": "sha256:f6444a4c944a943c087a34a86e4fa43c8e2f1a55a27f68cdef312b1a040270bb",
           "repository": "armory/igor-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -259,7 +286,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "igor-armory"
@@ -276,9 +303,9 @@ Event Payload
       "details": {
         "baseService": "kayenta",
         "image": {
-          "imageId": "sha256:6e5797baaac01b8506322b3e7d2e39c58e935cb7047044ba62a7b7282668679f",
+          "imageId": "sha256:754adacfdcb8949345229cf849cc92900bb58a69c594e6acb1cc341af55bc3e8",
           "repository": "armory/kayenta-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -286,7 +313,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "kayenta-armory"
@@ -301,38 +328,11 @@ Event Payload
         "sha": ""
       },
       "details": {
-        "baseService": "orca",
-        "image": {
-          "imageId": "sha256:7b53cb4705fb8f137622038301049868878355582255aa87232850c1e17bf998",
-          "repository": "armory/orca-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
-        },
-        "vcs": {
-          "repo": {
-            "orgName": "armory-io",
-            "repoName": "armory-extensions",
-            "type": "github"
-          },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
-        }
-      },
-      "name": "orca-armory"
-    },
-    {
-      "baseVcs": {
-        "repo": {
-          "orgName": "spinnaker",
-          "repoName": "spinnaker",
-          "type": "github"
-        },
-        "sha": ""
-      },
-      "details": {
         "baseService": "rosco",
         "image": {
-          "imageId": "sha256:8ad91ce3b99c3090e9b10ab4ad61f1cd79616c161d8082a111fde5e564097482",
+          "imageId": "sha256:115448dcf1d32d4cedd51f6cab9a8fdf0d31ad9eafc0a65e386086d71a644edb",
           "repository": "armory/rosco-armory",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -340,7 +340,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "rosco-armory"
@@ -357,9 +357,9 @@ Event Payload
       "details": {
         "baseService": "terraformer",
         "image": {
-          "imageId": "sha256:3577c587d6c3753d2d62f20774ecbfa84b82d382aaaa6da968348aa26b0551bb",
+          "imageId": "sha256:9886ef7ea9736f1360581917aeb1e13c49346fd66f400e99687a9a38a3f2ad48",
           "repository": "armory/terraformer",
-          "tag": "2026.12.04.20.48.53.release-2.40.x"
+          "tag": "2026.12.16.21.39.57.release-2.40.x"
         },
         "vcs": {
           "repo": {
@@ -367,7 +367,7 @@ Event Payload
             "repoName": "armory-extensions",
             "type": "github"
           },
-          "sha": "81289c788efb92bad4ea0a6245a185c0031fa67d"
+          "sha": "919b8afef69449f6e594c80d9096b036032d0f2d"
         }
       },
       "name": "terraformer"
