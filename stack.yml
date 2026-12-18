@@ -2,15 +2,15 @@ services:
   clouddriver-armory:
     baseService: clouddriver
     image:
-      imageId: sha256:033ae96cd791e5049469ab468df5ba6ce66086a5cf761d1eea70383c24bc06a9
+      imageId: sha256:05b7d6e80e6e1d763df0126310de64c5c4f8d532c5257b7028a288b18f003ccc
       repository: armory/clouddriver-armory
-      tag: 2026.11.23.13.05.50.main
+      tag: 2026.12.18.18.51.48.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 8de50df77fe25240cbbe0cfdad4be22346cff45b
+      sha: 7ae2ede670bd8eb1395a43123a312c4bc629950e
   deck-armory:
     baseService: deck
     image:
@@ -74,15 +74,15 @@ services:
   gate-armory:
     baseService: gate
     image:
-      imageId: sha256:2a8aee156a39d76ee0ba1bbee0275e3f2b23184bdd865ab8ba0ad2d922b11d2e
+      imageId: sha256:374cdc134c188c8da5941253af35ad368f14987933aa37022f7480752df095f7
       repository: armory/gate-armory
-      tag: 2026.11.23.13.05.50.main
+      tag: 2026.12.18.18.51.48.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 8de50df77fe25240cbbe0cfdad4be22346cff45b
+      sha: 7ae2ede670bd8eb1395a43123a312c4bc629950e
   igor-armory:
     baseService: igor
     image:
@@ -98,39 +98,39 @@ services:
   kayenta-armory:
     baseService: kayenta
     image:
-      imageId: sha256:a6bf554273b931f13e4f5c91ad0d420e00314c11f8b70d361a89c08607cd0ba7
+      imageId: sha256:90c16734b9557a9f1b94b85ce8e7019ed8c5356a12ae405a10f96581ce3902e1
       repository: armory/kayenta-armory
-      tag: 2026.11.23.13.05.50.main
+      tag: 2026.12.18.18.51.48.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 8de50df77fe25240cbbe0cfdad4be22346cff45b
+      sha: 7ae2ede670bd8eb1395a43123a312c4bc629950e
   orca-armory:
     baseService: orca
     image:
-      imageId: sha256:83a806bcbd322996934e1f5622eb92fd1e6ad95b10668f45922b0b4fb235145f
+      imageId: sha256:546388f133fd8c336e8f3bf4873ce484165dba6a7ec0681e62f6d15dc218ecf7
       repository: armory/orca-armory
-      tag: 2026.11.23.13.05.50.main
+      tag: 2026.12.18.18.51.48.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 8de50df77fe25240cbbe0cfdad4be22346cff45b
+      sha: 7ae2ede670bd8eb1395a43123a312c4bc629950e
   rosco-armory:
     baseService: rosco
     image:
-      imageId: sha256:a2ba4299e0f7f422ef3fe7ec87cb509010078bf370c4c2d3bd53220fb8caac63
+      imageId: sha256:c643f174b1ba16a45f70bf058b3f03b95ece64197e66a1229619c35ac0d885c0
       repository: armory/rosco-armory
-      tag: 2026.11.23.13.05.50.main
+      tag: 2026.12.18.18.51.48.main
     vcs:
       repo:
         orgName: armory-io
         repoName: armory-extensions
         type: github
-      sha: 8de50df77fe25240cbbe0cfdad4be22346cff45b
+      sha: 7ae2ede670bd8eb1395a43123a312c4bc629950e
   terraformer:
     baseService: terraformer
     image:
