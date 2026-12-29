@@ -11,9 +11,9 @@
     "details": {
       "baseService": "clouddriver",
       "image": {
-        "imageId": "sha256:033ae96cd791e5049469ab468df5ba6ce66086a5cf761d1eea70383c24bc06a9",
+        "imageId": "sha256:f7b73ca20b0e5c90f71838e87a1e3093bb533d1d0a3151a9c784b3289ddca679",
         "repository": "armory/clouddriver-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -21,7 +21,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "clouddriver-armory"
@@ -38,9 +38,9 @@
     "details": {
       "baseService": "deck",
       "image": {
-        "imageId": "sha256:6ca428bc1274fa4fbba1c4f715f8a535d16626e7920dd1f532256ba204983868",
+        "imageId": "sha256:21cab30cdd39b2122df0cadc0d00e5fd0bf2871e1c4a0e64cee51ccbcaa9b66e",
         "repository": "armory/deck-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -48,7 +48,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "deck-armory"
@@ -65,9 +65,9 @@
     "details": {
       "baseService": "echo",
       "image": {
-        "imageId": "sha256:36e4b2ec5067d463b6b86a3968e07f3cf0c1055a128332a75eb2afbbcb229878",
+        "imageId": "sha256:63f4f60f1bfb140e385c6d4a25dd2a8b41865ab78526484a0da144f8da95d26d",
         "repository": "armory/echo-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -75,7 +75,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "echo-armory"
@@ -92,9 +92,9 @@
     "details": {
       "baseService": "fiat",
       "image": {
-        "imageId": "sha256:f37d077ae012d734c3256496fbb35f8f4e7bfac3d0e9538a1a12c6d82836e09b",
+        "imageId": "sha256:8ffa8aeee3a75baf4bc94862bc8c40e744fc7eb14af4c981cac625ab28e3a92c",
         "repository": "armory/fiat-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -102,7 +102,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "fiat-armory"
@@ -119,9 +119,9 @@
     "details": {
       "baseService": "front50",
       "image": {
-        "imageId": "sha256:31aacf47c082651aac6e794ab6129309cc9bec8a506ac31e8296b86bdd509190",
+        "imageId": "sha256:c183eba6ddefc5db99155fa9272f88aca895cc4809b26b50b2b9a5be0807400d",
         "repository": "armory/front50-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -129,7 +129,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "front50-armory"
@@ -146,9 +146,9 @@
     "details": {
       "baseService": "gate",
       "image": {
-        "imageId": "sha256:2a8aee156a39d76ee0ba1bbee0275e3f2b23184bdd865ab8ba0ad2d922b11d2e",
+        "imageId": "sha256:d5f252b34250d1bba99bbc08f1572270484962111162f942bbf6f04822091e1e",
         "repository": "armory/gate-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -156,7 +156,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "gate-armory"
@@ -173,9 +173,9 @@
     "details": {
       "baseService": "igor",
       "image": {
-        "imageId": "sha256:c7408334f4763acb45b958066e45fbdf6447d812eefeae357725a7520962fa0d",
+        "imageId": "sha256:ba547b9a39cf4df83509bccd2ff58ed29e507c87de1cc29b40c9af048a7f4a92",
         "repository": "armory/igor-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -183,7 +183,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "igor-armory"
@@ -200,9 +200,9 @@
     "details": {
       "baseService": "kayenta",
       "image": {
-        "imageId": "sha256:a6bf554273b931f13e4f5c91ad0d420e00314c11f8b70d361a89c08607cd0ba7",
+        "imageId": "sha256:c3f09cc01cd0c052f53107dd3aca2658f43a2e1d55f243892d5812911f9a8d88",
         "repository": "armory/kayenta-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -210,7 +210,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "kayenta-armory"
@@ -227,9 +227,9 @@
     "details": {
       "baseService": "orca",
       "image": {
-        "imageId": "sha256:83a806bcbd322996934e1f5622eb92fd1e6ad95b10668f45922b0b4fb235145f",
+        "imageId": "sha256:723866e4e13faca7970a5e941c417f59ea7668235868bd5942a97329a2fd7aef",
         "repository": "armory/orca-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -237,7 +237,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "orca-armory"
@@ -254,9 +254,9 @@
     "details": {
       "baseService": "rosco",
       "image": {
-        "imageId": "sha256:a2ba4299e0f7f422ef3fe7ec87cb509010078bf370c4c2d3bd53220fb8caac63",
+        "imageId": "sha256:4f520c9eec8a906c768a10fb529eb8547b09cdff65c8f627f5dc8874df73da47",
         "repository": "armory/rosco-armory",
-        "tag": "2026.11.23.13.05.50.main"
+        "tag": "2026.12.29.20.54.56.main"
       },
       "vcs": {
         "repo": {
@@ -264,7 +264,7 @@
           "repoName": "armory-extensions",
           "type": "github"
         },
-        "sha": "8de50df77fe25240cbbe0cfdad4be22346cff45b"
+        "sha": "1a0cb0ba2fc0bd50fcb7d9472d7394c9bbdb216c"
       }
     },
     "name": "rosco-armory"
